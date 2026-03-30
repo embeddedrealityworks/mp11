@@ -20,6 +20,6 @@ pkg.generate(
   version: meson.project_version(),
 )
 
-if not meson.is_subproject() and get_option('tests')
+if not meson.is_subproject() and get_option('build_testing')
   subdir('test')
 endif

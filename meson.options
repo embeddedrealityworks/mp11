@@ -1,4 +1,4 @@
-option('tests',
+option('build_testing',
   type: 'boolean',
   value: false,
   description: 'Build and run tests',
